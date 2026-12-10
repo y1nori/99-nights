@@ -1,0 +1,6 @@
+{
+  "name": "99 Nights in the Forest",
+  "description": "A 3D atmospheric survival horror game inspired by 99 Nights in the Forest. Tend the campfire, gather resources, craft gear, rescue lost kids, and survive the Deer Monster.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
